@@ -1,0 +1,19 @@
+cd D:\GitHub\deepseek-harness
+corepack enable
+corepack prepare pnpm@11.28.5 --activate
+pnpm -v
+
+pnpm install
+
+pnpm run build
+
+启动 Web
+pnpm dsh web --port 23081 或 pnpm run start:web --port 23081
+
+
+可选：不想自动开浏览器时加 --no-open：
+pnpm dsh web --port 23081 --no-open
+
+
+搭好之后，开发时更常用：
+pnpm run dev:web --port 23081
